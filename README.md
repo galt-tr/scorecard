@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Selfish Sons Golf Tracker 🏌️
+
+A mobile-first PWA scorekeeping app built by the boys, for the boys.
+
+## Tech Stack
+- **Frontend:** Next.js 16 + React + TypeScript
+- **Styling:** Tailwind CSS
+- **Database:** SQLite + Drizzle ORM
+- **Hosting:** Vercel
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Generate database migrations
+npm run db:generate
+
+# Push schema to database
+npm run db:push
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) on your phone (same network) to use.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### MVP ✅
+- [x] Track rounds with hole-by-hole scoring
+- [x] Player profiles (Dylan, Connor, Kevin)
+- [x] Mobile-friendly scorecard UI
+- [x] Color-coded scores (eagle/birdie/par/bogey)
 
-## Learn More
+### In Progress
+- [ ] Persist rounds to SQLite
+- [ ] Course database (RT, Wild Dunes, etc.)
+- [ ] Round history and stats
 
-To learn more about Next.js, take a look at the following resources:
+### Future
+- [ ] GHIN handicap integration
+- [ ] Head-to-head stats and leaderboards
+- [ ] Shot tracking (fairways hit, GIR, putts)
+- [ ] Sim session import (Awesome Golf CSV)
+- [ ] Shit-talking generator based on performance
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Database Schema
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+See `src/db/schema.ts` for the full data model.
 
-## Deploy on Vercel
+## Scripts
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run dev          # Start dev server
+npm run build        # Production build
+npm run db:generate  # Generate migrations
+npm run db:push      # Push schema to DB
+npm run db:studio    # Open Drizzle Studio
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Contributors
+- Dylan (@dymurray) - Driver issues, ceiling holes
+- Connor (@ConnorAroundTheWorld) - Break 80 aspirations  
+- Kevin - 110+ denier (allegedly)
+
+---
+
+*"fragile swing protection mode"* - Ghanima, 2026
